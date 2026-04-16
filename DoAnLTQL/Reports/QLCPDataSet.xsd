@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="QLCPDataSet" targetNamespace="http://tempuri.org/QLCPDataSet.xsd" xmlns:mstns="http://tempuri.org/QLCPDataSet.xsd" xmlns="http://tempuri.org/QLCPDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:element name="QLCPDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DanhSachSanPham">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaSP" type="xs:string" minOccurs="0" />
+              <xs:element name="TenSP" type="xs:string" minOccurs="0" />
+              <xs:element name="TenLoai" type="xs:string" minOccurs="0" />
+              <xs:element name="DonGia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TrangThai" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ThongKeDoanhThu">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaHD" type="xs:string" minOccurs="0" />
+              <xs:element name="NgayLap" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TenKH" type="xs:string" minOccurs="0" />
+              <xs:element name="TenNV" type="xs:string" minOccurs="0" />
+              <xs:element name="TongTien" type="xs:decimal" minOccurs="0" />
+              <xs:element name="GiamGia" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ChiTietHoaDonReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaSP" type="xs:string" minOccurs="0" />
+              <xs:element name="TenSP" type="xs:string" minOccurs="0" />
+              <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+              <xs:element name="DonGia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ThanhTien" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
